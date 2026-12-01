@@ -71,3 +71,25 @@ The R script calculates summary statistics and regenerates the PDF figures in th
 - NCBI GenBank: https://www.ncbi.nlm.nih.gov/genbank/
 
 Scientific literature references and a more detailed biological discussion will be added before final submission.
+
+
+## Data Retrieval and Reproducibility
+
+The original `phage_analysis.ipynb` notebook documents
+exploratory programmatic data retrieval from PhagesDB
+and NCBI E-Utilities.
+
+Although the PhagesDB API initially worked, later
+requests returned HTTP 403 errors. As a fallback,
+the public PhagesDB bulk dataset was downloaded and
+saved as `data/PhagesDB_Data.txt`.
+
+NCBI GenBank records were retrieved programmatically
+and saved locally.
+
+The final Python script reads the 20 included GenBank
+files, validates genomic features, and reproduces
+the analysis dataset without requiring new downloads.
+
+The original notebook is included as a development
+record and is not intended to be run from start to finish.
